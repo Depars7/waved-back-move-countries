@@ -1,4 +1,11 @@
-"""Write the one-line excuse to /output/entry.txt."""
+"""A late excuse built on one tiny, fatal wave.
+
+The narrator was on time, waved back at a stranger who was never
+waving at them, and chose emigration over embarrassment. Dry,
+specific and human: the disproportion is the joke. This program
+writes that single line, exactly, to /output/entry.txt every run.
+No network, no randomness, no arguments are involved at all.
+"""
 
 import os
 
